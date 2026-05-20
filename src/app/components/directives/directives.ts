@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, Input } from '@angular/core';
 
 @Component({
   selector: 'app-directives',
@@ -6,4 +6,7 @@ import { Component } from '@angular/core';
   templateUrl: './directives.html',
   styleUrl: './directives.scss',
 })
-export class Directives {}
+export class Directives {
+  @Input() estate: boolean = true;
+  Languages: string[] = ['Angular', 'TypeScript', 'Java', 'Python', 'Php'];
+}

@@ -1,1 +1,7 @@
-<button>Cargar</button>
+<div class="table" *ngIf="estate">
+  <ul class="list">
+    <li class="element" *ngFor="let Languages of Languages">
+      {{ Languages }}
+    </li>
+  </ul>
+</div>

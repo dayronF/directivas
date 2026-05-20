@@ -1,1 +1,3 @@
-<app-directives></app-directives>
+<p *ngIf="carga">Cargando</p>
+<app-directives [estate]="estate" *ngIf="carga"></app-directives>
+<app-button (cargar)="click()" [estate]="estate"></app-button>
